@@ -1,0 +1,29 @@
+{
+  "employees": [
+    {
+      "employeeName": "Rashmi Tiwari",
+      "department": "CSE",
+      "designation": "BE",
+      "salary": 78888,
+      "age": 29,
+      "gender": "Female",
+      "email": "saraswatabhay2004@gmail.com",
+      "phone": "8057242442",
+      "profileImage": "",
+      "id": "_ZesZmjVVZY"
+    },
+    {
+      "employeeName": "Rashmi Tiwari",
+      "department": "CSE",
+      "designation": "BE",
+      "salary": 0,
+      "age": 21,
+      "gender": "Male",
+      "email": "saraswatabhay2004@gmail.com",
+      "phone": "8057242442",
+      "profileImage": "https://t3.ftcdn.net/jpg/02/94/09/56/360_F_294095655_0J1ksxzNkNnuwwkTWanpIt4zldEKgmYW.jpg",
+      "id": "velaLZ-P0Kc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
